@@ -20,6 +20,9 @@ Needs GameCoreFramework (with UI focus, see its changelog), UniTask and the Inpu
 In **Project Settings > Player > Active Input Handling** choose **Input System Package** or **Both**. Use *Both* while the project or
 another package still calls `UnityEngine.Input`.
 
+The Input Settings asset (also in the GameCore Hub, *Packages > Input*) and the installer show what is wrong with the setup, with a button to fix
+it: the input handling, and missing menu actions. In Play Mode the settings show the device in use and the prompt of every action.
+
 ## Quick start
 
 1. Add **GameCore/Input Installer** next to your `GameCoreRoot` (or `container.Install(new InputModuleInstaller(settings))`,

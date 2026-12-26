@@ -1,0 +1,14 @@
+{
+  "name": "GameCore.Input.Editor",
+  "rootNamespace": "GameCore.Inputs.Editor",
+  "references": ["GameCore.Input", "GameCore.Core", "GameCore.Editor", "Unity.InputSystem"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
