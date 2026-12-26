@@ -1,0 +1,17 @@
+{
+  "name": "GameCore.Input",
+  "rootNamespace": "GameCore.Inputs",
+  "references": ["GameCore.Core", "UniTask", "Unity.InputSystem", "UnityEngine.UI", "Unity.TextMeshPro"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    { "name": "com.unity.ugui", "expression": "2.0.0", "define": "GAMECORE_INPUT_TMP" },
+    { "name": "com.unity.textmeshpro", "expression": "", "define": "GAMECORE_INPUT_TMP" }
+  ],
+  "noEngineReferences": false
+}
