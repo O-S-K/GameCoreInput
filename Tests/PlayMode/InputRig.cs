@@ -62,6 +62,7 @@ namespace GameCore.Inputs.Tests
             var es = new GameObject("EventSystem");
             rig._owned.Add(es);
             rig.EventSystem = es.AddComponent<EventSystem>();
+            EventSystem.current = rig.EventSystem; // GameCore Debug may have made its own
             if (oldInputModule) es.AddComponent<StandaloneInputModule>();
             else es.AddComponent<UnityEngine.InputSystem.UI.InputSystemUIInputModule>();
 

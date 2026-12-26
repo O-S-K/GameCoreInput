@@ -456,7 +456,7 @@ namespace GameCore.Inputs.Tests
             var next = new GameObject("Next EventSystem", typeof(EventSystem));
             if (oldInputModule) next.AddComponent<StandaloneInputModule>();
             else next.AddComponent<InputSystemUIInputModule>();
-            _rig.EventSystem = next.GetComponent<EventSystem>();
+            EventSystem.current = _rig.EventSystem = next.GetComponent<EventSystem>(); // GameCore Debug may have made its own
             yield return Frames();
 
             yield return Tap(pad.dpad.down);
